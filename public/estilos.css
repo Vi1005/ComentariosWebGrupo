@@ -1,0 +1,51 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f8;
+    color: #293044;
+}
+
+.contenido {
+    max-width: 850px;
+    background-color: white;
+    padding: 35px;
+    border: 1px solid #e1e4e8;
+    border-radius: 8px;
+}
+
+h1 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.comentario {
+    background-color: #e5f2e2;
+    border-radius: 5px;
+    padding: 16px;
+    margin-top: 15px;
+}
+
+.comentario p {
+    overflow-wrap: anywhere;
+}
+
+.btn-primary {
+    background-color: #3678b8;
+    border-color: #3678b8;
+}
+
+@media (max-width: 600px) {
+    .contenido {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
